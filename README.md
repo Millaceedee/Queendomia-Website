@@ -19,7 +19,7 @@ This repository hosts the static source code (`HTML`, `CSS`, `JavaScript`, fonts
 - **Game Store (itch.io):** [queendomia.itch.io](https://queendomia.itch.io/) — *Queendomia: Black & Pink*
 - **Patreon:** [patreon.com/Millaceedee](https://www.patreon.com/Millaceedee/) — Tutorials, dev behind-the-scenes, crossdresser & makeup
 - **Discord:** [Join our community](https://discord.gg/EM89raNBhP) — Follow and help shape the game's development
-- **Creators:** [Nasty Von Nette](https://nastyvonnette.blogspot.com) & [MillaCeeDee](https://queendomia.com/millaceedee)
+- **Creators:** [Nasty Von Nette](https://nastyvonnette.blogspot.com) & [MillaCeeDee](https://millaceedee.blogspot.com/)
 
 ---
 
