@@ -1,185 +1,241 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Queendomia – Nasty Von Nette &amp; Millaceedee</title>
-<meta name="description" content="Welcome to Queendomia, the website of Nasty Von Nette and Millaceedee. Play our game Queendomia: Black &amp; Pink, join our Discord and follow our dev journey on Patreon.">
-<meta name="author" content="Nasty Von Nette &amp; Millaceedee">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#1f1f1f">
-<link rel="canonical" href="https://queendomia.com/">
 
-<link rel="icon" href="images/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<title>Queendomia – Nasty Von Nette &amp; Millaceedee</title>
+<meta name="description" content="Discover Black & Pink: BDSM Simulator, an adult 3D BDSM simulation game developed by Millaceedee. Explore minigames, Story Mode and split-screen gameplay at Queendomia.">
+<meta name="author" content="Nasty Von Nette & Millaceedee">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1f1f1f">
+
+<link rel="canonical" href="https://queendomia.com/">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Queendomia">
-<meta property="og:title" content="Queendomia – Nasty Von Nette &amp; Millaceedee">
-<meta property="og:description" content="Welcome to Queendomia, the website of Nasty Von Nette and Millaceedee.">
+<meta property="og:title" content="Black & Pink: BDSM Simulator | Queendomia">
+<meta property="og:description" content="An adult 3D BDSM simulation game developed by Millaceedee. Discover Black & Pink, its minigames, Story Mode and two-player gameplay.">
 <meta property="og:url" content="https://queendomia.com/">
 <meta property="og:image" content="https://queendomia.com/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Queendomia, Black & Pink: BDSM Simulator">
+<meta property="og:locale" content="en_US">
+
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Queendomia – Nasty Von Nette &amp; Millaceedee">
-<meta name="twitter:description" content="Welcome to Queendomia, the website of Nasty Von Nette and Millaceedee.">
+<meta name="twitter:title" content="Black & Pink: BDSM Simulator | Queendomia">
+<meta name="twitter:description" content="Discover our adult 3D BDSM simulation game developed by Millaceedee.">
 <meta name="twitter:image" content="https://queendomia.com/images/og-image.png">
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Queendomia","url":"https://queendomia.com/","sameAs":["https://queendomia.itch.io/","https://www.patreon.com/Millaceedee/","https://github.com/Millaceedee","https://discord.gg/EM89raNBhP"]}
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://queendomia.com/#website",
+      "name":"Queendomia",
+      "url":"https://queendomia.com/",
+      "inLanguage":["en","fi"],
+      "publisher":{"@id":"https://queendomia.com/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://queendomia.com/#organization",
+      "name":"Queendomia",
+      "url":"https://queendomia.com/",
+      "sameAs":[
+        "https://queendomia.itch.io/",
+        "https://www.patreon.com/Millaceedee/",
+        "https://github.com/Millaceedee",
+        "https://discord.gg/EM89raNBhP"
+      ]
+    },
+    {
+      "@type":"VideoGame",
+      "@id":"https://queendomia.com/#game",
+      "name":"Black & Pink: BDSM Simulator",
+      "alternateName":"Queendomia: Black & Pink",
+      "url":"https://queendomia.itch.io/black-and-pink",
+      "image":"https://queendomia.com/images/og-image.png",
+      "description":"An independently developed adult 3D BDSM simulation game featuring minigames, Story Mode and two-player split-screen gameplay.",
+      "genre":["Simulation","BDSM","Adult"],
+      "gamePlatform":["Windows","Linux","Android"],
+      "applicationCategory":"Game",
+      "author":{
+        "@type":"Person",
+        "name":"Millaceedee",
+        "url":"https://millaceedee.blogspot.com/"
+      },
+      "publisher":{"@id":"https://queendomia.com/#organization"}
+    }
+  ]
+}
 </script>
 
 <style>
-/* Fontit: tiedostot kansiossa fonts/ */
-@font-face{
-  font-family:"Double Feature";
-  src:url("fonts/subset-DoubleFeature.woff2") format("woff2"),
-      url("fonts/subset-DoubleFeature.woff") format("woff"),
-      url("fonts/DoubleFeature20.ttf") format("truetype");
-  font-weight:400; font-style:normal; font-display:swap;
-}
-@font-face{
-  font-family:"Zombie Holocaust";
-  src:url("fonts/subset-ZombieHolocaust.woff2") format("woff2"),
-      url("fonts/subset-ZombieHolocaust.woff") format("woff"),
-      url("fonts/ZombieHolocaust-0aL4.ttf") format("truetype");
-  font-weight:400; font-style:normal; font-display:swap;
-}
-:root{
-  --font-body:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
-  --bg:#1f1f1f; --card:#2b2b2b; --line:#3d3d3d;
-  --pink:#D4145A; --pink-soft:#FF4081; --text:#f2f2f2; --muted:#b0b0b0;
-}
+@font-face{font-family:DF;src:url("fonts/subset-DoubleFeature.woff2") format("woff2");font-display:swap}
+@font-face{font-family:ZH;src:url("fonts/subset-ZombieHolocaust.woff2") format("woff2");font-display:swap}
+:root{--bg:#1f1f1f;--card:#2b2b2b;--pink:#D4145A;--soft:#FF4081;--text:#f2f2f2;--muted:#b0b0b0}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0; min-height:100vh; color:var(--text); background:var(--bg);
-  font:16px/1.55 var(--font-body);
-  background-image:radial-gradient(ellipse 80% 50% at 50% 0,rgba(224,24,95,.28),transparent 70%);
-  background-repeat:no-repeat;
-}
-.wrap{max-width:680px; margin:0 auto; padding:max(28px,env(safe-area-inset-top)) 20px max(40px,env(safe-area-inset-bottom))}
-header{text-align:center; padding:12px 0 8px}
-.logo{width:100%; max-width:560px; height:auto; filter:drop-shadow(0 0 28px rgba(224,24,95,.45))}
-.intro{margin:20px auto 32px; max-width:26em; text-align:center; font-size:1.6rem; line-height:1.4; color:var(--text)}
-.intro a,.intro a:visited,.intro a:active{text-decoration:none; color:var(--pink); font-size:.85em;
-  transition:color .3s ease, text-shadow .3s ease}
-.intro a:hover,.intro a:focus-visible{color:#fff; text-decoration:none; outline:none;
-  text-shadow:0 0 5px var(--pink-soft), 0 0 10px rgba(255,64,129,.5)}
-.intro a:focus-visible{outline:2px solid var(--pink-soft); outline-offset:3px}
-.nvn{font-family:"Zombie Holocaust",var(--font-body)}
-.mcd{font-family:"Double Feature",var(--font-body)}
-.links{display:grid; grid-auto-rows:1fr; gap:14px; margin:0; padding:0; list-style:none}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 80% 50% at 50% 0,rgba(224,24,95,.28),transparent 70%) no-repeat var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,Arial,sans-serif}
+a{color:var(--soft)}
+.wrap{max-width:760px;margin:auto;padding:max(28px,env(safe-area-inset-top)) 20px max(40px,env(safe-area-inset-bottom))}
+.lang{display:flex;justify-content:flex-end;gap:8px}
+.lang button{font:inherit;font-size:.9rem;cursor:pointer;color:var(--muted);background:none;padding:4px 12px;border:1px solid transparent;border-radius:6px}
+.lang button:hover{color:white;background:#ffffff10}
+.lang button[aria-pressed=true]{color:var(--soft);border-color:var(--pink);background:#D4145A20}
+button:focus-visible,a:focus-visible{outline:2px solid var(--soft);outline-offset:3px}
+header{text-align:center;padding:12px 0 8px}
+.logo{display:block;width:100%;max-width:560px;height:auto;margin:auto;filter:drop-shadow(0 0 28px #e0185f73)}
+.intro{max-width:26em;margin:20px auto 32px;text-align:center;font-size:1.6rem;line-height:1.4}
+.intro a{text-decoration:none;color:var(--pink);font-size:.85em}
+.intro a:hover{color:white;text-shadow:0 0 10px var(--soft)}
+.nvn{font-family:ZH,sans-serif}
+.mcd{font-family:DF,sans-serif}
+.links{display:grid;gap:14px;margin:0;padding:0;list-style:none}
 .links li{display:flex}
-.links a{
-  position:relative; isolation:isolate; overflow:hidden;
-  display:block; flex:1; min-height:92px; padding:18px 20px; color:var(--text); text-decoration:none;
-  background:linear-gradient(135deg,rgba(212,20,90,.22) 0%,rgba(145,20,212,.13) 100%),var(--card);
-  border:1px solid rgba(255,64,129,.35); border-left:4px solid var(--pink); border-radius:14px;
-  box-shadow:0 4px 12px rgba(0,0,0,.3);
-  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
-}
-.links a::before{
-  content:""; position:absolute; inset:0; z-index:-1; opacity:0; transition:opacity .3s ease;
-  background:linear-gradient(135deg,rgba(255,64,129,.38) 0%,rgba(145,20,212,.26) 100%);
-}
-.links a:hover,.links a:focus-visible{
-  transform:translateY(-2px); border-color:var(--pink-soft); box-shadow:0 6px 20px rgba(212,20,90,.4); outline:none;
-}
-.links a:hover::before,.links a:focus-visible::before{opacity:1}
-.links a:focus-visible{outline:2px solid var(--pink-soft); outline-offset:3px}
-.name{display:block; font-size:1.2rem; font-weight:700; color:var(--pink-soft)}
-.desc{display:block; margin-top:2px; color:var(--muted); font-size:.98rem}
-.lang{display:flex; justify-content:flex-end; gap:8px}
-.lang button{
-  font:inherit; font-size:.9rem; cursor:pointer; color:var(--muted); background:none;
-  padding:4px 12px; border-radius:6px; border:1px solid transparent; transition:all .2s ease;
-}
-.lang button:hover{color:#fff; background:rgba(255,255,255,.06)}
-.lang button[aria-pressed="true"]{color:var(--pink-soft); font-weight:700; border-color:var(--pink); background:rgba(212,20,90,.12)}
-.lang button:focus-visible{outline:2px solid var(--pink-soft); outline-offset:2px}
-footer{margin-top:40px; text-align:center; color:var(--muted); font-size:.85rem}
-footer a{color:var(--pink-soft)}
-@media (min-width:700px){
-  .wrap{padding-top:56px}
-  .links{grid-template-columns:1fr 1fr}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.links a:hover{transform:none}}
+.links a{position:relative;isolation:isolate;overflow:hidden;display:block;flex:1;min-height:92px;padding:18px 20px;color:var(--text);text-decoration:none;background:linear-gradient(135deg,#d4145a38,#9114d421),var(--card);border:1px solid #ff408159;border-left:4px solid var(--pink);border-radius:14px;box-shadow:0 4px 12px #0000004d;transition:.2s}
+.links a:hover{transform:translateY(-2px);border-color:var(--soft);box-shadow:0 6px 20px #d4145a66}
+.name{display:block;font-size:1.2rem;font-weight:700;color:var(--soft)}
+.desc{display:block;margin-top:2px;color:var(--muted);font-size:.98rem}
+.content{margin-top:38px;padding:24px;background:#2b2b2bc9;border:1px solid #3d3d3d;border-radius:14px}
+.content h2{margin:0 0 12px;color:var(--soft);font-size:1.4rem}
+.content h3{margin:24px 0 8px;font-size:1.12rem}
+.content p{margin:0 0 12px;color:var(--muted)}
+.content a{color:var(--soft)}
+footer{margin-top:40px;text-align:center;color:var(--muted);font-size:.85rem}
+@media(min-width:700px){.wrap{padding-top:56px}.links{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.intro{font-size:1.35rem}.content{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
+
 <body>
 <div class="wrap">
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="en" aria-pressed="true">EN</button>
-    <button type="button" data-lang="fi" aria-pressed="false">FI</button>
-  </div>
-  <header>
-    <h1 style="margin:0">
-      <img class="logo" src="images/logo.png" width="1100" height="275" alt="Queendomia">
-    </h1>
-  </header>
 
-  <p class="intro"><span data-i18n="intro1">Welcome to Queendomia, the website of</span>
-    <a href="https://nastyvonnette.blogspot.com" class="nvn" target="_blank" rel="noopener">Nasty Von Nette</a>
-    <span data-i18n="and">and</span>
-    <a href="https://millaceedee.blogspot.com" class="mcd" target="_blank" rel="noopener">MillaCeeDee</a>.</p>
+<nav class="lang" aria-label="Language">
+<button type="button" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" data-lang="fi" aria-pressed="false">FI</button>
+</nav>
 
-  <main>
-    <ul class="links">
-      <li><a href="https://queendomia.itch.io/" target="_blank" rel="noopener">
-        <span class="name" data-i18n="n1">Game store</span>
-        <span class="desc" data-i18n="d1">Our game “Queendomia: Black &amp; Pink”</span></a></li>
-      <li><a href="https://www.patreon.com/Millaceedee/" target="_blank" rel="noopener">
-        <span class="name">Patreon</span>
-        <span class="desc" data-i18n="d2">Tutorials, dev behind-the-scenes, crossdresser &amp; makeup</span></a></li>
-      <li><a href="https://github.com/Millaceedee" target="_blank" rel="noopener">
-        <span class="name">Github</span>
-        <span class="desc" data-i18n="d3">Websites and guides</span></a></li>
-      <li><a href="https://discord.gg/EM89raNBhP" target="_blank" rel="noopener">
-        <span class="name">Discord</span>
-        <span class="desc" data-i18n="d4">Join our community and help shape the game’s development</span></a></li>
-    </ul>
-  </main>
+<header>
+<h1 style="margin:0">
+<img class="logo" src="images/logo.png" width="1100" height="275" alt="Queendomia, Nasty Von Nette and Millaceedee">
+</h1>
+</header>
 
-  <footer>
-    <p><span data-i18n="contact">Contact</span>: <a href="mailto:queendomia@proton.me">queendomia@proton.me</a></p>
-  </footer>
+<p class="intro">
+<span data-i="intro">Welcome to Queendomia, the website of</span>
+<a class="nvn" href="https://nastyvonnette.blogspot.com" target="_blank" rel="noopener">Nasty Von Nette</a>
+<span data-i="and">and</span>
+<a class="mcd" href="https://millaceedee.blogspot.com" target="_blank" rel="noopener">Millaceedee</a>.
+</p>
+
+<main>
+<ul class="links">
+<li><a href="https://queendomia.itch.io/black-and-pink" target="_blank" rel="noopener">
+<span class="name">Black &amp; Pink: BDSM Simulator</span>
+<span class="desc" data-i="gameDesc">Our adult 3D BDSM simulation game</span>
+</a></li>
+
+<li><a href="https://www.patreon.com/Millaceedee/" target="_blank" rel="noopener">
+<span class="name">Patreon</span>
+<span class="desc" data-i="patreon">Tutorials, development updates, crossdressing and makeup</span>
+</a></li>
+
+<li><a href="https://github.com/Millaceedee" target="_blank" rel="noopener">
+<span class="name">GitHub</span>
+<span class="desc" data-i="github">Web development, programming projects and guides</span>
+</a></li>
+
+<li><a href="https://discord.gg/EM89raNBhP" target="_blank" rel="noopener">
+<span class="name">Discord</span>
+<span class="desc" data-i="discord">Join our community and help shape the game's development</span>
+</a></li>
+</ul>
+
+<section class="content">
+<h2 data-i="aboutTitle">About Queendomia</h2>
+<p data-i="about">Queendomia is the creative home of Nasty Von Nette and Millaceedee, combining adult gaming, programming, digital art and independent creative projects.</p>
+
+<h3>Black &amp; Pink: BDSM Simulator</h3>
+<p data-i="gameText">Black &amp; Pink: BDSM Simulator is an independently developed adult 3D BDSM simulation game created with Unity. Explore interactive minigames, Story Mode and two-player split-screen gameplay. Developed by Millaceedee, with Nasty Von Nette as voice actress and creative muse.</p>
+<p><a href="https://queendomia.itch.io/black-and-pink" target="_blank" rel="noopener" data-i="gameLink">Play Black &amp; Pink: BDSM Simulator</a></p>
+
+<h3 data-i="creativeTitle">Creative Projects &amp; Development</h3>
+<p data-i="creative">We also share web development projects, programming tutorials, digital art and behind-the-scenes content. Visit our Patreon for updates or join our Discord community to discuss the game and share ideas.</p>
+</section>
+</main>
+
+<footer>
+<p><span data-i="contact">Contact</span>: <a href="mailto:queendomia@proton.me">queendomia@proton.me</a></p>
+<p>&copy; <span id="year"></span> Queendomia. <span data-i="rights">All rights reserved.</span></p>
+</footer>
 </div>
+
 <script>
 (function(){
-  var T={
-    en:{t:"Queendomia – Nasty Von Nette & Millaceedee",
-      m:"Welcome to Queendomia, the website of Nasty Von Nette and Millaceedee. Play our game Queendomia: Black & Pink, join our Discord and follow our dev journey on Patreon.",
-      intro1:"Welcome to Queendomia, the website of",and:"and",n1:"Game store",
-      d1:"Our game “Queendomia: Black & Pink”",
-      d2:"Tutorials, dev behind-the-scenes, crossdresser & makeup",
-      d3:"Websites and guides",d4:"Join our community and help shape the game’s development",contact:"Contact"},
-    fi:{t:"Queendomia – Nasty Von Nette & Millaceedee",
-      m:"Tervetuloa Queendomiaan, Nasty Von Netten ja Millaceedeen sivustolle. Pelaa peliämme Queendomia: Black & Pink, liity Discordiin ja seuraa kehitystä Patreonissa.",
-      intro1:"Tervetuloa Queendomiaan, sivuston tekijät:",and:"ja",n1:"Pelikauppa",
-      d1:"Pelimme “Queendomia: Black & Pink”",
-      d2:"Tutoriaaleja ja kulissien takaa koodaus-, ristiinpukeutumis- & meikkaustarinoita",
-      d3:"Nettisivuja ja oppaita",d4:"Liity yhteisöömme ja vaikuta pelin kehitykseen",contact:"Yhteystiedot"}
-  };
-  var KEY="qd-lang";
-  function saved(){try{var v=localStorage.getItem(KEY);return T[v]?v:null}catch(e){return null}}
-  function apply(l){
-    var d=T[l];
-    document.documentElement.lang=l;
-    document.title=d.t;
-    var m=document.querySelector('meta[name="description"]');if(m)m.content=d.m;
-    document.querySelectorAll("[data-i18n]").forEach(function(el){el.textContent=d[el.dataset.i18n]});
-    document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l)});
-  }
-  document.querySelectorAll(".lang button").forEach(function(b){
-    b.addEventListener("click",function(){
-      apply(b.dataset.lang);
-      try{localStorage.setItem(KEY,b.dataset.lang)}catch(e){}
-    });
-  });
-  apply(saved()||"en");
+const text={
+en:{
+intro:"Welcome to Queendomia, the website of",and:"and",
+gameDesc:"Our adult 3D BDSM simulation game",
+patreon:"Tutorials, development updates, crossdressing and makeup",
+github:"Web development, programming projects and guides",
+discord:"Join our community and help shape the game's development",
+aboutTitle:"About Queendomia",
+about:"Queendomia is the creative home of Nasty Von Nette and Millaceedee, combining adult gaming, programming, digital art and independent creative projects.",
+gameText:"Black & Pink: BDSM Simulator is an independently developed adult 3D BDSM simulation game created with Unity. Explore interactive minigames, Story Mode and two-player split-screen gameplay. Developed by Millaceedee, with Nasty Von Nette as voice actress and creative muse.",
+gameLink:"Play Black & Pink: BDSM Simulator",
+creativeTitle:"Creative Projects & Development",
+creative:"We also share web development projects, programming tutorials, digital art and behind-the-scenes content. Visit our Patreon for updates or join our Discord community to discuss the game and share ideas.",
+contact:"Contact",rights:"All rights reserved.",
+title:"Black & Pink: BDSM Simulator | Queendomia",
+description:"Discover Black & Pink: BDSM Simulator, an adult 3D BDSM simulation game developed by Millaceedee. Explore minigames, Story Mode and split-screen gameplay at Queendomia."
+},
+fi:{
+intro:"Tervetuloa Queendomiaan, sivuston tekijät:",and:"ja",
+gameDesc:"Aikuisille suunnattu 3D BDSM -simulaatiopelimme",
+patreon:"Tutoriaaleja, kehityspäivityksiä, ristiinpukeutumista ja meikkausta",
+github:"Verkkosivuja, ohjelmointiprojekteja ja oppaita",
+discord:"Liity yhteisöömme ja vaikuta pelin kehitykseen",
+aboutTitle:"Tietoa Queendomia-sivustosta",
+about:"Queendomia on Nasty Von Netten ja Millaceedeen yhteinen luova koti, jossa yhdistyvät aikuisille suunnatut pelit, ohjelmointi, digitaalinen taide ja itsenäiset luovat projektit.",
+gameText:"Black & Pink: BDSM Simulator on Unityllä kehitetty itsenäinen aikuisille suunnattu 3D BDSM -simulaatiopeli. Pelissä on minipelejä, Story Mode sekä kahden pelaajan jaetun ruudun pelimuoto. Pelin kehittäjä on Millaceedee, ja Nasty Von Nette toimii ääninäyttelijänä sekä luovana muusana.",
+gameLink:"Pelaa Black & Pink: BDSM Simulator -peliä",
+creativeTitle:"Luovat projektit ja pelinkehitys",
+creative:"Jaamme myös verkkokehitysprojekteja, ohjelmointiohjeita, digitaalista taidetta ja kulissien takaista sisältöä. Patreonista löydät päivityksiä ja Discord-yhteisössämme voit keskustella pelistä ja jakaa ideoita.",
+contact:"Yhteystiedot",rights:"Kaikki oikeudet pidätetään.",
+title:"Queendomia – Black & Pink: BDSM Simulator",
+description:"Tutustu Black & Pink: BDSM Simulator -peliin, Millaceedeen kehittämään aikuisille suunnattuun 3D BDSM -simulaatiopeliin. Minipelit, Story Mode ja kahden pelaajan pelimuoto."
+}
+};
+
+function apply(lang){
+const d=text[lang]||text.en;
+document.documentElement.lang=lang;
+document.title=d.title;
+document.querySelector('meta[name="description"]').content=d.description;
+document.querySelector('meta[property="og:title"]').content=d.title;
+document.querySelector('meta[property="og:description"]').content=d.description;
+document.querySelector('meta[name="twitter:title"]').content=d.title;
+document.querySelector('meta[name="twitter:description"]').content=d.description;
+document.querySelectorAll("[data-i]").forEach(el=>el.textContent=d[el.dataset.i]);
+document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+try{localStorage.setItem("qd-lang",lang)}catch(e){}
+}
+
+let lang="en";
+try{lang=localStorage.getItem("qd-lang")||"en"}catch(e){}
+if(!text[lang])lang="en";
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>apply(b.dataset.lang)));
+document.getElementById("year").textContent=new Date().getFullYear();
+apply(lang);
 })();
 </script>
 </body>
