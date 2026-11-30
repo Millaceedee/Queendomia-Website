@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -110,13 +109,15 @@ header{text-align:center;padding:12px 0 8px}
 .content p{margin:0 0 12px;color:var(--muted)}
 .content a{color:var(--soft)}
 footer{margin-top:40px;text-align:center;color:var(--muted);font-size:.85rem}
+#snowflake-container{position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;overflow:hidden}
 @media(min-width:700px){.wrap{padding-top:56px}.links{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.intro{font-size:1.35rem}.content{padding:20px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}#snowflake-container{display:none}}
 </style>
 </head>
 
 <body>
+<div id="snowflake-container"></div>
 <div class="wrap">
 
 <nav class="lang" aria-label="Language">
@@ -238,5 +239,6 @@ document.getElementById("year").textContent=new Date().getFullYear();
 apply(lang);
 })();
 </script>
+<script src="js/snowflakes.min.js" defer></script>
 </body>
 </html>
